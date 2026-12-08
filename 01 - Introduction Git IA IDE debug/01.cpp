@@ -35,4 +35,49 @@ int main()                                  // 3
 // - éxecution              5
 
 // 3
+/* programme avec erreurs
+include iostream;           #include <iostream>
+use spacename std;          using namespace std;
+int Main()                  int main(){
+out < 'Hello' < endln;      cout << "Hello" << endl;
+Return;                     return EXIT_SUCCESS;
+                            }
+end;                        pas à mettre
+*/
+
+// 4
+/*
+#include <iostream>
+
+using namespace std;
+
+int main() {
+    int* p = nullptr;
+    *p = 42;
+    cout << "hello" << endl;
+}
+// le programme compile mais affiche : Process finished with exit code -1073741819 (0xC0000005)
+// Ca vient du fait qu'on crée un pointeur vers un entier qu'on met à 0 donc pointe vers rien
+// *p demande d'aller à l'adresse de p pour y écrire 42, mais p n'a pas d'adresse, donc pas possible
+// Le programme crash du coup et du coup cout n'est jamais executé
+*/
+
+// 5
+/*
+#include <iostream>
+#include <cstdlib>
+#include <array>
+
+using namespace std;
+
+int main() {
+    array a { 1, 2, 3};
+    for(int i = 0; i < 10; ++i)
+        a.at(i) = i;
+    cout << "hello" << endl;
+    return EXIT_SUCCESS;
+}
+*/
+// Le programme s'arrête quand i vaut 3
+// car
 
