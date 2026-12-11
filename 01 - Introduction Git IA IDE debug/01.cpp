@@ -79,5 +79,6 @@ int main() {
 }
 */
 // Le programme s'arrête quand i vaut 3
-// car
+// car a.at(3) lance une exception std::out_of_range non attrapée
+// les indices valides d'un std::array de taille 3 sont 0, 1 et 2. (cases 0, 1, 2)
 
